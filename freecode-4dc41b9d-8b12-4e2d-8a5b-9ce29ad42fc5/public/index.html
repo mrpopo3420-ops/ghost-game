@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PHANTASM — 3D Paranormal Investigation</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    { "imports": {
+      "three": "./vendor/three.module.min.js",
+      "three/addons/": "./vendor/addons/"
+    } }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-label="3D ghost-hunting game view"></canvas>
+  <div id="ui"></div>
+
+  <div id="fallback" class="fallback">
+    <h2>3D could not start</h2>
+    <p>This game needs WebGL. Try a recent browser with hardware acceleration turned on, then reload.</p>
+    <button type="button" onclick="location.reload()">Reload</button>
+  </div>
+
+  <script type="module" src="main.js" onerror="document.body.classList.add('no-3d')"></script>
+</body>
+</html>
